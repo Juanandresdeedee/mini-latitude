@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-08-14T08:56:31.818036",
+  "input": {
+    "a": 25,
+    "b": 0,
+    "operation": "divide"
+  },
+  "tool": "calculator",
+  "output": null,
+  "status": "error",
+  "error_type": "ZeroDivisionError",
+  "error_message": "division by zero",
+  "evaluation": {
+    "passed": false,
+    "score": 0.0,
+    "reason": "Fall\u00f3 con ZeroDivisionError: division by zero"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-08-14T08:30:14.680860",
+  "input": {
+    "a": 25,
+    "b": 4,
+    "operation": "multiply"
+  },
+  "tool": "calculator",
+  "output": 100,
+  "status": "success"
+}
